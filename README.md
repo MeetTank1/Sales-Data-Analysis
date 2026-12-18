@@ -148,14 +148,16 @@ link can be added in the **Dashboard Link** section above.
 This page presents the top 5 and bottom 5 products by Sales, Quantity,
 and Profit.
 
-![Top/Bottom 5 Analysis](Screenshots/Top_Bottom_5_Analysis.webp)
+![Top/Bottom 5 Analysis](Top_Bottom_5_Analysis.png)
+
+
 
 ### 2. Sales Dashboard Overview
 
 This page provides an overview of sales trends, net profit versus net
 sales, promotional discounts, and city-wise discount value.
 
-![Sales Dashboard Overview](Screenshots/Sales_Dashboard_Overview.webp)
+![Sales Dashboard Overview](Sales_Dashboard_Overview.png)
 
 ### 3. Sales, Profit and Quantity Analysis
 
@@ -163,7 +165,8 @@ This page allows users to compare Sales, Profit, and Quantity using a
 date-range filter.
 
 ![Sales, Profit and Quantity
-Analysis](Screenshots/Sales_Profit_Quantity_Date_Filter.webp)
+Analysis](Sales_Profit_Quantity_Date_Filter.png)
+
 
 ## Insights
 
